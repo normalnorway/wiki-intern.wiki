@@ -27,11 +27,11 @@ Mulige modeller for å håndtere cannabis i samfunnet.
 Justispolitisk kan man dele inn i 3 hovedmodeller for
 cannabispolitikken:
 
-  * **Straffemodellen** -- Cannabis er forbudt, og både salg og bruk
+  * **Straffemodellen** – Cannabis er forbudt, og både salg og bruk
     straffes.
-  * **Avkriminaliseringsmodellen** -- Cannabis er forbudt, men bruk
+  * **Avkriminaliseringsmodellen** – Cannabis er forbudt, men bruk
     straffes ikke. Salg straffes.
-  * **Legaliseringsmodellen** -- Cannabis er lovlig, både salg og bruk er
+  * **Legaliseringsmodellen** – Cannabis er lovlig, både salg og bruk er
     lovlig innenfor visse restriksjoner.
 
 For å finne ut hvilken modell man støtter, så kan det stilles 2 enkle
@@ -40,9 +40,9 @@ spørsmål:
   1. Synes du at bruk av cannabis skal være straffbart?
   2. Synes du at salg av cannabis skal være straffbart?
 
-Hvis JA på begge så støtter man Straffemodellen.  
-Hvis NEI på begge så støtter man Legaliseringsmodellen.  
-Hvis NEI på 1) og JA på 2) så støtter man Avkriminaliseringsmodellen.
+Hvis JA på begge så støtter man *Straffemodellen*.  
+Hvis NEI på begge så støtter man *Legaliseringsmodellen*.  
+Hvis NEI på 1) og JA på 2) så støtter man *Avkriminaliseringsmodellen*.
 
 
 #### Diverse
